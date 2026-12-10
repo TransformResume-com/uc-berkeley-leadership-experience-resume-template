@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-berkeley-leadership-experience-resume-template?ref=github)
 
-![UC Berkeley Leadership Experience Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cb8-0225-76f8-bcbe-d7fb0af9286d/1796853111975.webp)
+![UC Berkeley Leadership Experience Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cb8-0225-76f8-bcbe-d7fb0af9286d/1796853111975.webp)
 
 [Download the sample PDF](uc-berkeley-leadership-experience-resume-template.pdf)
 
