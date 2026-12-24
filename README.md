@@ -10,6 +10,14 @@
 
 A one-page resume for college students and recent graduates who want to show leadership. The name and one line of contact details are centred at the top. Bold capital section titles with a thin rule lead into Education, Leadership Experience and Skills and Interests. Each role shows the organisation and place, then the title and dates in bold italics, with bullet points below. Prints on one US Letter page in a classic serif.
 
+## Who this is for
+
+Students and graduates of UC Berkeley Leadership Experience writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UC Berkeley Leadership Experience resume template, UC Berkeley Leadership Experience resume, UC Berkeley Leadership Experience CV, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
